@@ -33,24 +33,43 @@
 
   <div class="container legal-content">
     <h1>Privacy Policy</h1>
-    <p>Last updated: August 26, 2026</p>
+    <p>Last updated: December 29, 2026</p>
 
-    <p>At <strong>AI Gameplay Auto-Editor Studio Pro</strong> ("we", "our", or "us"), we are deeply committed to protecting your privacy. This Privacy Policy explains how our desktop application and website handle your data.</p>
+    <p>At <strong>AutoEditor</strong> (including the <strong>AutoEditor: Gameplay Cutter</strong> Android app and <strong>AI Gameplay Auto-Editor Studio Pro</strong> for PC, "we", "our", or "us"), we are committed to protecting your privacy. This Privacy Policy explains how our apps and website handle your data.</p>
 
-    <h2>1. 100% Local Offline Processing</h2>
-    <p>The core principle of AI Gameplay Auto-Editor Studio Pro is local computation. <strong>All video analysis, AI trimming, rendering, and media processing occur entirely offline on your local computer.</strong> We do NOT upload, stream, store, or transmit your raw video recordings, audio tracks, or finished video renders to any external servers or cloud services.</p>
+    <h2>1. Local Offline Video Editing (Default)</h2>
+    <p>Core video editing features — including Dead Air Cutting, Action Moment Detection, trimming, audio mixing, and Gallery/local exports — run <strong>locally on your device</strong>. Normal video editing does NOT upload your raw video recordings or finished exports to our servers.</p>
 
-    <h2>2. Information We Collect</h2>
-    <p>We do not collect personal usage data from inside the desktop application. When purchasing our software through authorized payment partners (such as JVZoo), basic transactional information (such as your name, email address, and order confirmation) is processed securely by the respective payment platform to deliver your product license and support.</p>
+    <h2>2. Optional Cloud Features (My Voice Studio — Android)</h2>
+    <p>If you choose to use the optional <strong>My Voice Studio</strong> feature, data is transmitted securely over HTTPS/TLS solely to provide the feature you requested:</p>
+    <ul style="margin: 12px 0 16px 20px; color: #cbd5e1; line-height: 1.7;">
+      <li><strong>Voice Profile & Cloning (Optional):</strong> Only after you check the consent box confirming it is your own voice and record a 10–20 second sample, your audio sample is sent through our Cloudflare Worker backend to <strong>Fish Audio</strong> to create a <strong>private</strong> voice model used solely to generate your voiceovers.</li>
+      <li><strong>Voiceover Script Synthesis:</strong> When you tap Generate, your typed script text is sent securely to Fish Audio to return the spoken audio file to your device.</li>
+      <li><strong>Optional AI Script Drafting:</strong> When you tap <em>Draft with AI</em>, small compressed still frames (low-resolution thumbnails, typically under 500 KB total) plus your optional style/language hint are sent to <strong>Google Gemini</strong> solely to return editable draft lines. Your full video file is never uploaded.</li>
+      <li><strong>Anonymous Session & Balance Data:</strong> We generate a random, anonymous session ID (no email/password login required) stored in our Cloudflare D1 database to save your voice profile link, remaining voice seconds, AI draft credits, and basic usage logs (action type, byte size, seconds deducted — used for billing accuracy and abuse prevention).</li>
+    </ul>
 
-    <h2>3. Cookies and Analytics</h2>
-    <p>Our website uses minimal, standard analytical cookies strictly to understand visitor traffic patterns and ensure optimal performance. No personally identifiable information is sold, rented, or shared with third-party advertisers.</p>
+    <h2>3. How to Delete Your Voice & Data</h2>
+    <p>You can <strong>permanently delete your cloned voice profile at any time</strong> inside the Android app via <strong>My Voice Studio → Delete</strong>. Deleting removes your voice model from Fish Audio and clears the link in our database immediately. You may also request full deletion of your anonymous session record by emailing <a href="mailto:autoeditor.pro.help@outlook.com" style="color: var(--neon-cyan);">autoeditor.pro.help@outlook.com</a> (include your Voice Studio ID if shown in a feedback email).</p>
 
-    <h2>4. Data Security</h2>
-    <p>All financial transactions are conducted via industry-standard 256-bit SSL encrypted payment gateways. We never store or have access to your credit card numbers or banking passwords.</p>
+    <h2>4. Advertising, Analytics & In-App Purchases</h2>
+    <ul style="margin: 12px 0 16px 20px; color: #cbd5e1; line-height: 1.7;">
+      <li><strong>Google AdMob (Android free tier):</strong> Free users may see rewarded or post-save interstitial ads served by Google AdMob, which may collect Device or other IDs (such as the Google Advertising ID) for ad delivery, analytics, and fraud prevention in accordance with <a href="https://policies.google.com/privacy" style="color: var(--neon-cyan);" target="_blank" rel="noopener">Google's Privacy Policy</a>. Paid Pro/VIP subscribers do not receive ads.</li>
+      <li><strong>Google Play Billing & Desktop Payments:</strong> Mobile purchases and subscriptions are processed by Google Play; our backend verifies purchase tokens with Google Play solely to credit your account and prevent fraud. Desktop licenses are processed securely by authorized payment partners (such as JVZoo). We never store credit card numbers or banking passwords.</li>
+      <li><strong>Website Cookies & Analytics:</strong> Our website uses standard analytics cookies to understand traffic patterns and improve site performance.</li>
+    </ul>
 
-    <h2>5. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please reach out to our dedicated support team at <a href="mailto:autoeditor.pro.help@outlook.com" style="color: var(--neon-cyan);">autoeditor.pro.help@outlook.com</a>.</p>
+    <h2>5. Voluntary Support & Bug Reports</h2>
+    <p>When you choose to tap <em>Send Feedback or Report Bug</em> inside the app, your email app opens a pre-filled draft containing diagnostic details (app version, device model, Android OS, RAM/free storage, feature area, and optional clip resolution/duration/size) so we can resolve issues faster. Nothing is sent unless you explicitly send the email.</p>
+
+    <h2>6. Data Security & Third-Party Sharing</h2>
+    <p>We do <strong>not</strong> sell or rent your voice recordings, scripts, videos, or personal information. Data is processed exclusively by essential service providers listed above (Cloudflare, Fish Audio, Google Gemini, Google Play, Google AdMob, and JVZoo) under encrypted HTTPS/TLS connections.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>AutoEditor is not intended for children under 13, and users may not upload or clone the voice of a minor.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions or deletion requests regarding this Privacy Policy, please contact us at <a href="mailto:autoeditor.pro.help@outlook.com" style="color: var(--neon-cyan);">autoeditor.pro.help@outlook.com</a>.</p>
   </div>
 
   <!-- Footer -->
